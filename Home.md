@@ -12,6 +12,9 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 - **Serverless Backend (AWS Lambda & API Gateway)**: Ensures secure, scalable, and cost-effective processing of form submissions.
 - **Google Sheets Integration**: Client data is automatically stored and managed for hospital staff.
 
+## UI Snapshots
+<img width="326" alt="Screenshot 2025-02-12 at 4 06 21 PM" src="https://github.com/user-attachments/assets/7a3e57ba-49d1-4630-98b5-08235de955d2" />
+
 ## Tech Stack
 
 - **Frontend**: React Native (Expo)  
