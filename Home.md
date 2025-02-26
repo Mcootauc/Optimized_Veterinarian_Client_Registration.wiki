@@ -13,7 +13,10 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 - **Airtable Integration**: Client data is automatically stored and managed for hospital staff.
 
 ## UI Snapshots
-<img width="326" alt="Screenshot 2025-02-12 at 4 06 21 PM" src="https://github.com/user-attachments/assets/7a3e57ba-49d1-4630-98b5-08235de955d2" />
+<img width="326" alt="Page1" src="https://github.com/user-attachments/assets/51a03088-afea-409f-a923-5ff953df810e" />
+<img width="326" alt="Page2" src="https://github.com/user-attachments/assets/ee286b5c-4cb8-4060-b5bc-dfedd033446f" />
+<img width="326" alt="Page3" src="https://github.com/user-attachments/assets/e04f45cd-1a61-40ed-8557-9407ca675616" />
+<img width="326" alt="Page4" src="https://github.com/user-attachments/assets/8a874ca2-729d-4911-a3d4-19621ebd5acd" />
 
 ## Tech Stack
 
