@@ -19,5 +19,5 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 
 - **Frontend**: React Native (Expo)  
 - **Backend**: AWS Lambda, API Gateway  
-- **Database/Storage**: Airtable Sheets API  
+- **Database/Storage**: Airtable API  
 - **Deployment**: AWS Serverless Infrastructure  
