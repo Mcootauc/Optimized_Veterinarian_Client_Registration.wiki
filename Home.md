@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the **Optimized Veterinarian Client Registration System** project. This repository documents the development of an automated client registration system tailored for all veterinary hospitals. The system leverages modern technologies such as **React Native Expo** for an Android-based front-end, **AWS Lambda** for a serverless backend, and **Airtable API** for seamless data management. The goal is to replace inefficient paper-based registration with a digital, secure, scalable solution. This project also lays the groundwork for a **Software-as-a-Service (SaaS) platform**, allowing veterinary hospitals to adopt the system through a subscription model.
+Welcome to the **Optimized Veterinarian Client Registration System** project. This repository documents the development of an automated client registration system tailored for all veterinary hospitals. The system leverages modern technologies such as **React Native Expo** for an Android-based front-end, **AWS Lambda** for a serverless backend, and **Supabase** for seamless data management. The goal is to replace inefficient paper-based registration with a digital, secure, scalable solution. This project also lays the groundwork for a **Software-as-a-Service (SaaS) platform**, allowing veterinary hospitals to adopt the system through a subscription model.
 
 ## Project Relevance
 
@@ -10,7 +10,7 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 
 - **React Native Expo Android Application**: A user-friendly interface for clients to input registration details.
 - **Serverless Backend (AWS Lambda & API Gateway)**: Ensures secure, scalable, and cost-effective processing of form submissions.
-- **Airtable Integration**: Client data is automatically stored and managed for hospital staff.
+- **Supabase Integration**: Client data is automatically stored and managed for hospital staff.
 
 ## UI Snapshots
 <img width="326" alt="Page1" src="https://github.com/user-attachments/assets/51a03088-afea-409f-a923-5ff953df810e" />
@@ -22,5 +22,5 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 
 - **Frontend**: React Native (Expo)  
 - **Backend**: AWS Lambda, API Gateway  
-- **Database/Storage**: Airtable API  
+- **Database/Storage**: Supabase
 - **Deployment**: AWS Serverless Infrastructure  
