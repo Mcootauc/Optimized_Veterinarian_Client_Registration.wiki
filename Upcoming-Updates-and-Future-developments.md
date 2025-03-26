@@ -8,3 +8,6 @@ The plan is to implement AWS Lambda and API Gateway for sprint 4
 
 ## 3/12/25
 The plan is to implement AWS Lambda and API Gateway for sprint 5
+
+## 3/26/25 
+The plan is to improve the UI of the address field, improve the website, and have users test it at ValleyVetHospital
