@@ -10,7 +10,6 @@
 
 2. Install dependencies and build the android platform
     ```bash
-    npm install @supabase/supabase-js
     npx expo install expo-dev-client
     eas build --profile development --platform android
    ```
