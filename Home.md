@@ -13,10 +13,17 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 - **Supabase Integration**: Client data is automatically stored and managed in a PostgreSQL database with real-time updates and easy access for hospital staff.
 
 ## UI Snapshots
-<img width="326" alt="Page1" src="https://github.com/user-attachments/assets/51a03088-afea-409f-a923-5ff953df810e" />
-<img width="326" alt="Page2" src="https://github.com/user-attachments/assets/ee286b5c-4cb8-4060-b5bc-dfedd033446f" />
-<img width="326" alt="Page3" src="https://github.com/user-attachments/assets/e04f45cd-1a61-40ed-8557-9407ca675616" />
-<img width="326" alt="Page4" src="https://github.com/user-attachments/assets/8a874ca2-729d-4911-a3d4-19621ebd5acd" />
+### Tablet
+<img width="406" alt="Sprint5_Page1" src="https://github.com/user-attachments/assets/5202dc98-c1bf-48dc-922a-b2f6273032a6" />
+<img width="411" alt="Sprint5_Page2" src="https://github.com/user-attachments/assets/3fc60cb0-55d0-4690-8f4e-26ae367415c2" />
+<img width="407" alt="Sprint5_Page3" src="https://github.com/user-attachments/assets/95200356-af82-42c6-b021-410cc2def153" />
+<img width="407" alt="Sprint5_Page4" src="https://github.com/user-attachments/assets/36013676-822f-48c5-819e-341b9adbb1df" />
+<img width="406" alt="Sprint5_Page5" src="https://github.com/user-attachments/assets/74bd885e-6d8e-42ed-a76c-85d4e0a9632a" />
+
+### Website
+![Sprint5_WebPage1](https://github.com/user-attachments/assets/d46a7519-70b6-41f2-aad5-c78399d5896b)
+
+![Sprint5_WebPage2](https://github.com/user-attachments/assets/56fe0a67-0b68-47fd-bc49-3b78dff0c1fb)
 
 ## Tech Stack
 
