@@ -17,11 +17,13 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 ## UI Snapshots
 
 ### Tablet
-<img width="406" alt="Sprint5_Page1" src="https://github.com/user-attachments/assets/5202dc98-c1bf-48dc-922a-b2f6273032a6" />
-<img width="411" alt="Sprint5_Page2" src="https://github.com/user-attachments/assets/3fc60cb0-55d0-4690-8f4e-26ae367415c2" />
-<img width="407" alt="Sprint5_Page3" src="https://github.com/user-attachments/assets/95200356-af82-42c6-b021-410cc2def153" />
-<img width="407" alt="Sprint5_Page4" src="https://github.com/user-attachments/assets/36013676-822f-48c5-819e-341b9adbb1df" />
-<img width="406" alt="Sprint5_Page5" src="https://github.com/user-attachments/assets/74bd885e-6d8e-42ed-a76c-85d4e0a9632a" />
+![Sprint6_Mobile1](https://github.com/user-attachments/assets/33ca711b-dcf1-4483-9ed6-4c499639ad01)
+![Sprint6_Mobile2](https://github.com/user-attachments/assets/807027ee-e93d-4863-a001-69def039a354)
+![Sprint6_Mobile3](https://github.com/user-attachments/assets/8dc83fef-d8dc-4046-ae58-a3bf5516063b)
+![Sprint6_Mobile4](https://github.com/user-attachments/assets/f06314d2-039c-4484-b31e-23a38186bc29)
+![Sprint6_Mobile5](https://github.com/user-attachments/assets/4aa69aed-0e31-4aa5-a306-27ccc20e49f3)
+![Sprint6_Mobile6](https://github.com/user-attachments/assets/0c934e86-3e7f-4b39-9f70-44b8d2b91346)
+![Sprint6_Mobile7](https://github.com/user-attachments/assets/a65d1472-369e-4652-8bc8-86ab73f0ef04)
 
 ### Website
 ![Sprint5_WebPage1](https://github.com/user-attachments/assets/d46a7519-70b6-41f2-aad5-c78399d5896b)
