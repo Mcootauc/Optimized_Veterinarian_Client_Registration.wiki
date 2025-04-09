@@ -11,8 +11,11 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 - **React Native Expo Android Application**: A user-friendly interface for clients to input registration details.
 - **Serverless Backend (Supabase)**: Provides secure API endpoints, real-time database interactions, and built-in authentication without managing traditional servers.
 - **Supabase Integration**: Client data is automatically stored and managed in a PostgreSQL database with real-time updates and easy access for hospital staff.
+- **Vet Technician Frontend Website**: A web-based interface that displays new client data pulled directly from Supabase, enabling veterinary technicians to easily view, copy data to their clipboard, and delete entries once processed.
+- **Google Chrome Extension**: Automatically pastes copied client data into the Neo IDEXX New Client form, significantly speeding up data entry and streamlining workflow.
 
 ## UI Snapshots
+
 ### Tablet
 <img width="406" alt="Sprint5_Page1" src="https://github.com/user-attachments/assets/5202dc98-c1bf-48dc-922a-b2f6273032a6" />
 <img width="411" alt="Sprint5_Page2" src="https://github.com/user-attachments/assets/3fc60cb0-55d0-4690-8f4e-26ae367415c2" />
@@ -27,7 +30,7 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 
 ## Tech Stack
 
-- **Frontend**: React Native (Expo)  
-- **Backend**: Supabase (Database + RESTful API)  
-- **Database/Storage**: Supabase (PostgreSQL + Storage)  
+- **Frontend**: React Native (Expo), React (Website)
+- **Backend**: Supabase (Database + RESTful API)
+- **Database/Storage**: Supabase (PostgreSQL + Storage)
 - **Hosting**: Supabase
