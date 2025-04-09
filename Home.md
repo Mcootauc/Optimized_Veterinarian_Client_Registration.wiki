@@ -27,8 +27,10 @@ Veterinary hospitals often rely on **manual, paper-based registration**, leading
 
 ### Website
 ![Sprint5_WebPage1](https://github.com/user-attachments/assets/d46a7519-70b6-41f2-aad5-c78399d5896b)
-
 ![Sprint5_WebPage2](https://github.com/user-attachments/assets/56fe0a67-0b68-47fd-bc49-3b78dff0c1fb)
+
+### Chrome Extension
+![Sprint6_ChomeExtension](https://github.com/user-attachments/assets/b13e7e36-1911-41c3-9094-7c7530926b2e)
 
 ## Tech Stack
 
