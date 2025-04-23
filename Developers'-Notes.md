@@ -26,3 +26,8 @@ During the last sprint, I completed the following
 - Created a Chrome extension that speeds up input and streamlines the process
 - Changed the Date of Birth field from Calendar to Spinner because it makes input easier for the user
 - Started on Figma for a more appealing page design
+
+## 4/23/25
+During the last sprint, I completed the following
+- Fixed Autofill completely
+- Updated UI/UX to account for keyboard popup. 
