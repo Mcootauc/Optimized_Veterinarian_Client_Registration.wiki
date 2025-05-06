@@ -1,6 +1,6 @@
 # Welcome
 
-Welcome to the **Optimized Veterinarian Client Registration System** project (A.K.A. **OVCR**). This repository documents the development of an automated client registration system tailored for all veterinary hospitals. The system leverages modern technologies such as **React Native Expo** for an Android-based front-end and **Supabase** for seamless backend and data management. The goal is to replace inefficient paper-based registration with a digital, secure, scalable solution. This project also lays the groundwork for a **Software-as-a-Service (SaaS) platform**, allowing veterinary hospitals to adopt the system through a subscription model.
+Welcome to the **Optimized Veterinarian Client Registration** project (A.K.A. **OVCR**). This repository documents the development of an automated client registration system tailored for all veterinary hospitals. The system leverages modern technologies such as **React Native Expo** for an Android-based front-end and **Supabase** for seamless backend and data management. The goal is to replace inefficient paper-based registration with a digital, secure, scalable solution. This project also lays the groundwork for a **Software-as-a-Service (SaaS) platform**, allowing veterinary hospitals to adopt the system through a subscription model.
 
 ## Project Relevance
 
