@@ -17,3 +17,6 @@ The plan is to completely fix the Chrome extension and improve the page design
 
 ## 4/23/25
 To clean up the UI/UX for the Android tablet and the website.
+
+## 5/7/25
+Implement new UI/UX, make a New Pet Form, and have a mandarin translation
