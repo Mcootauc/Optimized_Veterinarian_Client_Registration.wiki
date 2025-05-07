@@ -34,3 +34,8 @@ During the last sprint, I completed the following
 - Updated UI/UX to account for keyboard pop-up. 
 - Updated Microchip ID to be optional and to be a number with a length of 9, 10, or 15
 - Updated the Website's display for microchip to say "None" or the ID number. 
+
+## 5/7/25
+During the final sprint, I completed the following
+- Updated UI/UX
+- Added network error handling
